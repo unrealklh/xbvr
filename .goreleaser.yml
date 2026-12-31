@@ -1,3 +1,4 @@
+version: 2
 before:
   hooks:
     - go mod download
@@ -96,6 +97,7 @@ builds:
 dockers:
   -
     use: buildx
+    context: default
     dockerfile: Dockerfile
     extra_files:
       - xbvr_data
@@ -115,6 +117,7 @@ dockers:
       - --label=org.opencontainers.image.revision={{ .FullCommit }}
   -
     use: buildx
+    context: default
     dockerfile: Dockerfile
     extra_files:
       - xbvr_data
@@ -134,6 +137,7 @@ dockers:
       - --label=org.opencontainers.image.revision={{ .FullCommit }}
   -
     use: buildx
+    context: default
     dockerfile: Dockerfile
     extra_files:
       - xbvr_data
