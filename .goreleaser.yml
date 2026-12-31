@@ -105,6 +105,8 @@ dockers:
     goarch: amd64
     image_templates:
       - ghcr.io/{{.Env.GITHUB_PROJECT}}:{{ .Version }}-amd64
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}:latest-amd64
+
     build_flag_templates:
       - --platform=linux/amd64
       - --no-cache
@@ -161,7 +163,7 @@ docker_manifests:
 #      - ghcr.io/{{.Env.GITHUB_PROJECT}}:{{ .Version }}-armv7
   - name_template: ghcr.io/{{.Env.GITHUB_PROJECT}}:latest
     image_templates:
-      - ghcr.io/{{.Env.GITHUB_PROJECT}}:{{ .Version }}-amd64
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}:latest-amd64
 #      - ghcr.io/{{.Env.GITHUB_PROJECT}}:{{ .Version }}-arm64
 #      - ghcr.io/{{.Env.GITHUB_PROJECT}}:{{ .Version }}-armv7
 
