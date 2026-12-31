@@ -17,12 +17,13 @@ release-dry-run-snapshot:
 		--rm \
 		--privileged \
 		-e CGO_ENABLED=1 \
+		--env-file .release-env \
 		-v /var/run/docker.sock:/var/run/docker.sock \
 		-v `pwd`:/go/src \
 		-v `pwd`/sysroot:/sysroot \
 		-w /go/src \
 		ghcr.io/goreleaser/goreleaser-cross:${GORELEASER_CROSS_VERSION} \
-		--clean --skip-validate --skip-publish --snapshot
+		--clean --skip=validate,publish --snapshot
 
 .PHONY: release-dry-run
 release-dry-run:
