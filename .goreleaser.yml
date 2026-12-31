@@ -106,7 +106,7 @@ dockers:
     goos: linux
     goarch: amd64
     image_templates:
-      - ghcr.io/{{.Env.GITHUB_PROJECT}}:latest-amd64
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}:amd64
     build_flag_templates:
       - --platform=linux/amd64
       - --no-cache
@@ -125,7 +125,7 @@ dockers:
     goos: linux
     goarch: arm64
     image_templates:
-      - ghcr.io/{{.Env.GITHUB_PROJECT}}:latest-arm64
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}:arm64
     build_flag_templates:
       - --platform=linux/arm64
       - --no-cache
@@ -145,7 +145,7 @@ dockers:
     goarch: arm
     goarm: 7
     image_templates:
-      - ghcr.io/{{.Env.GITHUB_PROJECT}}:latest-armv7
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}:armv7
     build_flag_templates:
       - --platform=linux/arm/v7
       - --no-cache
@@ -227,3 +227,4 @@ changelog:
 
 release:
   disable: false
+  make_latest: true
