@@ -106,7 +106,7 @@ dockers_v2:
       - docker_start.sh
 
   images:
-      - ghcr.io/{{.Env.GITHUB_PROJECT}}:amd64
+      - ghcr.io/{{.Env.GITHUB_PROJECT}}
     
   tags:
       - "{{ .Version }}"
