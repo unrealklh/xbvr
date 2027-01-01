@@ -137,10 +137,10 @@ archives:
     - xbvr_data/**
     - README.md
 
-  format_overrides:
-    - # Which GOOS to override the format for.
-      goos: [windows, darwin]
-      formats: [zip]
+#  format_overrides:
+#    - # Which GOOS to override the format for.
+#      goos: [windows, darwin]
+#      formats: [zip]
       
   name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
 
