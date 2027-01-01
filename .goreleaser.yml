@@ -139,8 +139,8 @@ archives:
 
   format_overrides:
     - # Which GOOS to override the format for.
-      goos: windows, darwin
-      formats: ["zip"]
+      goos: [windows, darwin]
+      formats: [zip]
       
   name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
 
