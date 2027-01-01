@@ -127,12 +127,7 @@ dockers_v2:
 
 archives:
 - 
-
   id: archives
-  
-  ids:
-    - default
-    
   files:
     - xbvr_data/**
     - README.md
