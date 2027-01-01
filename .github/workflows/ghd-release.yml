@@ -17,6 +17,7 @@ jobs:
       - name: Calculate new date-based tag
         id: calculate_tag
         run: |
+          export TZ=America/New_York
           YEAR=$(date +%Y)
           # Use %-m to get month without leading zero (e.g., 7 instead of 07)
           MONTH=$(date +%-m) 
